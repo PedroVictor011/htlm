@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubra a Web</title>
+</head>
+<body>
+   
+    <h1>Bem-vindo ao Descubra a Web</h1>
+
+    
+    <p>
+        O objetivo do site <strong>Descubra a Web</strong> é ajudar iniciantes a 
+        aprender os primeiros passos no mundo da programação e do desenvolvimento web. 
+        Aqui você encontrará dicas, exemplos e recursos úteis para começar sua jornada.
+    </p>
+
+   
+    <p>
+        Para aprender mais sobre HTML, visite este 
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+            guia completo de HTML na MDN
+        </a>.
+    </p>
+
+    
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/WWW_logo_by_Robert_Cailliau.svg" 
+         alt="Imagem representando a Web" width="300">
+</body>
+</html>
